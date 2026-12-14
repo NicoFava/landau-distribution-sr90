@@ -1,0 +1,20 @@
+% Tabella generata automaticamente da src/analyze_landau.py (richiede \usepackage{booktabs})
+\begin{table}[htbp]
+  \centering
+  \caption{Confronto dei parametri di fit (in canali MCA) per lo spettro $^{90}\mathrm{Sr}/^{90}\mathrm{Y}$ su rivelatore al silicio da $200\,\mu\mathrm{m}$ (convenzione parametri \texttt{ROOT::TMath::Landau} / \texttt{langaus.C}).}
+  \label{tab:landau_fit_summary}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{llcccccc}
+    \toprule
+    Modello & Spettro & Range [ch] & MPV [ch] & Width ($\xi$) [ch] & $\sigma_G$ [ch] & Area & $\chi^2/\mathrm{ndf}$ \\
+    \midrule
+    Landau pura & Fondo sottratto (A) & $[448, 4854]$ & $899.38 \pm 0.06$ & $126.09 \pm 0.03$ & --- & $(1.9815 \pm 0.0005) \times 10^{7}$ & $928097.0/4404 = 210.74$ \\
+    Langaus (A) & Fondo sottratto (A) & $[448, 4854]$ & $920.99 \pm 0.07$ & $90.67 \pm 0.05$ & $146.15 \pm 0.09$ & $(2.0477 \pm 0.0005) \times 10^{7}$ & $105623.9/4403 = 23.99$ \\
+    Langaus (B) & Non sottratto (B) & $[464, 4854]$ & $921.02 \pm 0.07$ & $90.62 \pm 0.05$ & $146.41 \pm 0.10$ & $(2.0479 \pm 0.0005) \times 10^{7}$ & $105449.2/4387 = 24.04$ \\
+    \midrule
+    Bonus: Langaus + Gauss (comp.~1) & Fondo sottratto (A) & $[448, 4854]$ & $922.15 \pm 0.07$ & $87.68 \pm 0.06$ & $149.63 \pm 0.10$ & $(2.0350 \pm 0.0005) \times 10^{7}$ & $88998.5/4400 = 20.23$ \\
+    Bonus: Doppia Langaus (comp.~1) & Fondo sottratto (A) & $[448, 4854]$ & $922.15 \pm 0.07$ & $87.68 \pm 0.06$ & $149.64 \pm 0.10$ & $(2.0350 \pm 0.0005) \times 10^{7}$ & $89167.5/4399 = 20.27$ \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}

@@ -1,0 +1,8 @@
+numpy>=1.26
+scipy>=1.15
+matplotlib>=3.8
+
+# Dipendenze opzionali:
+# iminuit>=2.25   # minimizzazione chi2 tramite MIGRAD+HESSE (fallback automatico: scipy.optimize.curve_fit)
+# uproot>=5.0     # esportazione spectra.root se PyROOT non e' disponibile
+# pytest>=8.0     # esecuzione suite di test

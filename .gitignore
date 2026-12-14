@@ -1,0 +1,38 @@
+# Dati sperimentali grezzi e processati (non tracciati su GitHub)
+*.Chn
+*.chn
+data/
+
+# Python cache e build
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Test e coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Ambienti virtuali
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter, IDE e file temporanei/OS
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.tmp
+*.log
+
+# Nota: outputs/ (inclusi outputs/plots/*.png, outputs/plots/*.pdf e outputs/fit_summary.*)
+# e' intenzionalmente NON ignorato cosi' che grafici e tabelle vengano caricati su GitHub.

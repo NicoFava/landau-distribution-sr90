@@ -1,0 +1,20 @@
+[project]
+name = "landau-distribution-sr90"
+version = "0.1.0"
+description = "Pipeline Python per parsing ORTEC .Chn, sottrazione del fondo e fit Landau/Langaus (Sr-90/Y-90 su Si 200 um)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.15",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+minuit = ["iminuit>=2.25"]
+root = ["uproot>=5.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
