@@ -16,14 +16,15 @@ Pipeline Python pulita e riproducibile per ispezionare, convertire e analizzare 
 ├── outputs/
 │   ├── fit_summary.md       # Tabella riassuntiva completa (Markdown)
 │   ├── fit_summary.tex      # Tabella comparativa pronta per LaTeX (booktabs)
-│   └── plots/               # Grafici ad alta risoluzione (PNG 300 DPI + PDF)
+│   └── plots/
+│       └── fit_models_comparison.png  # Grafico principale tracciato (gli altri vengono generati in locale)
 ├── requirements.txt
 ├── pyproject.toml
-├── .gitignore               # Esclude dati grezzi (*.Chn) e processati (data/), mantiene tracciati i grafici
+├── .gitignore               # Esclude dati (*.Chn, data/) e gli altri grafici locali; traccia solo fit_models_comparison.png
 └── LICENSE
 ```
 
-> **Nota sui dati**: i file sperimentali grezzi (`landau.Chn`, `background.Chn`) e i file convertiti in `data/processed/` sono esclusi dal controllo di versione tramite `.gitignore`, mentre tutti i grafici (`outputs/plots/`) e le tabelle riassuntive (`outputs/fit_summary.*`) sono inclusi nel repository.
+> **Nota sui file tracciati**: i file sperimentali grezzi (`landau.Chn`, `background.Chn`) e i file convertiti in `data/processed/` sono esclusi tramite `.gitignore`. Tra i grafici generati da `src/analyze_landau.py` viene tracciato su GitHub unicamente `outputs/plots/fit_models_comparison.png`, insieme alle tabelle riassuntive (`outputs/fit_summary.*`).
 
 ---
 
@@ -107,18 +108,6 @@ La tabella completa (incluso lo studio di stabilità e il confronto LaTeX) è di
 
 ---
 
-## Galleria Grafici
+## Grafico Principale — Confronto Modelli di Fit
 
-### Fit Langaus principale e residui normalizzati
-![Fit Langaus su spettro con fondo sottratto](outputs/plots/fit_langaus_subtracted.png)
-
-### Confronto Landau pura vs Langaus (A) vs Langaus (B)
 ![Confronto modelli Landau pura e Langaus](outputs/plots/fit_models_comparison.png)
-
-### Stabilità dei parametri rispetto al range di fit
-![Studio di stabilità rispetto al range di fit](outputs/plots/fit_range_stability.png)
-
-### Diagnostica residui in scala logaritmica e fit bonus a due componenti
-![Diagnostica residui in scala logaritmica](outputs/plots/diagnostic_langaus_residuals_log.png)
-
-![Fit bonus a due componenti sulla spalla secondaria](outputs/plots/bonus_two_component_fit.png)

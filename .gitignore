@@ -3,6 +3,18 @@
 *.chn
 data/
 
+# Tra i grafici generati traccia esclusivamente fit_models_comparison.png
+outputs/plots/*
+!outputs/plots/fit_models_comparison.png
+
+# File sensibili e credenziali (difesa preventiva)
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secret*
+
 # Python cache e build
 __pycache__/
 *.py[cod]
@@ -33,6 +45,3 @@ Thumbs.db
 *.swp
 *.tmp
 *.log
-
-# Nota: outputs/ (inclusi outputs/plots/*.png, outputs/plots/*.pdf e outputs/fit_summary.*)
-# e' intenzionalmente NON ignorato cosi' che grafici e tabelle vengano caricati su GitHub.
